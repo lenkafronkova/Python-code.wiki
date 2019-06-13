@@ -1,1 +1,2 @@
-**To be edited**
+  * Numpy arrays:
+    * [P1: Basic operations](Practicals1)
