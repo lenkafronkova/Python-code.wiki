@@ -1,3 +1,7 @@
+# Basic functions:
+***type()**- returns the data type
+
+![image](https://user-images.githubusercontent.com/23084713/59437267-8769bf80-8df1-11e9-89b2-3c3dada2e0de.png)
 # Iterations:
 
 **zip()**- iteration over two or more lists in parallel:
@@ -12,7 +16,7 @@
 
 ![image](https://user-images.githubusercontent.com/23084713/59429725-a7dd4e00-8de0-11e9-9bd5-c7106da74061.png)
 
-***type()**- returns the data type
+
 
 
 
