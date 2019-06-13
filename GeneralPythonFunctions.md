@@ -6,7 +6,7 @@
 
 **split()**- splits a character on a symbol
 ```
-character.split(".")
+characterData.split(".")
 ```
 
 **zip()**- iteration over two or more lists in parallel:
