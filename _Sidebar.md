@@ -1,4 +1,4 @@
- * [General Python Functions](GeneralFunctions)
+ * [General Python Functions](GeneralPythonFunctions)
  
  * Numpy arrays
     * [Basic operations](NumpyBasicOperations)
