@@ -1,2 +1,2 @@
   * Numpy arrays
-    * [Basic operations](Practicals1)
+    * [Basic operations](NumpyBasicOperations)
