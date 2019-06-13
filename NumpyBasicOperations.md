@@ -2,3 +2,14 @@
 ```
 newArray = numpyArray.astype(int)
 ```
+
+**2. change NA values to 0**
+```
+where_NAN = np.isnan(numpyArray)
+numpyArray[where_NAN]=0
+``` 
+
+**3. calculate mean of a numpy array excluding NAs**
+```
+meanValue = numpyArray[~np.isnan(numpyArray)].mean()
+```
