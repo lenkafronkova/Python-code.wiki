@@ -6,4 +6,10 @@
 
 **enumerate**- iteration over indices or items in a list:
 
+![image](https://user-images.githubusercontent.com/23084713/59429355-eaeaf180-8ddf-11e9-92bb-03d02db80ac9.png)
+
+**zip() and enumerate()**- use both functions together:
+
+
+
 
