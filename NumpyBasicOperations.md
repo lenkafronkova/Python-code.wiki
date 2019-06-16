@@ -18,3 +18,10 @@ meanValue = numpyArray[~np.isnan(numpyArray)].mean()
 ```
 np.unique(numpyArray, return_counts= True)
 ```
+
+**5. loop through an array and applygin a condition**
+```
+for i in np.nditer(numpyArray, op_flags=['readwrite']):
+if i ==2:
+i[...] = i/2
+```
