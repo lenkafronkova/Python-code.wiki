@@ -5,3 +5,4 @@
     * [Arcpy array operations](ArcpyArrayOperations)
 
 * [Pandas](PandasFunctions)
+* [Plots with Matplotlib](Matplotlib)
