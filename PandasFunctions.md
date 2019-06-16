@@ -35,7 +35,7 @@ df.to_csv("path"+"FileName.csv", sep=",")
 df.rename(columns={"oldName":"newName"})
 ```
 
-**8. list unique values from a column*
+**8. list unique values from a column**
 ```
 df["column"].unique()
 ```
@@ -48,5 +48,10 @@ df = pd.merge(df1, df2, on = "column")
 **10. copy index to a new column**
 ```
 df["new_column"] = df.index
+```
+
+**11. pivot dataframe**
+```
+df = df1.ivot(index = "columnName", columns = "columnName", values = "value")
 ```
 
