@@ -13,3 +13,8 @@ numpyArray[where_NAN]=0
 ```
 meanValue = numpyArray[~np.isnan(numpyArray)].mean()
 ```
+
+**4. find unique values in an array**
+```
+np.unique(numpyArray, return_counts= True)
+```
