@@ -1,3 +1,6 @@
+#Arrays
+array shape: array(rows, columns, levels) = array(axis 0, axis 1, axis x), axis z denotes 3D array
+
 **1. change array data type**
 ```
 newArray = numpyArray.astype(int)
