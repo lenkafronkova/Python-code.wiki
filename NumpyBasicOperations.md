@@ -71,7 +71,7 @@ copy = boolean, True- create a copy in the result, False- modifies the array and
 array = numpyArray.pop()
 ```
 
-**10.remove values based on index**
+**10. remove values based on index**
 ```
-np.delete(numpyArray, index0
+np. delete(numpyArray, index0
 ```
