@@ -1,5 +1,18 @@
-#Arrays
-array shape: array(rows, columns, levels) = array(axis 0, axis 1, axis x), axis z denotes 3D array
+# Arrays
+* array is a structure that stores values of the same data type, it can have N dimensions
+* vector is a 1 dimensional array
+* matrix is a 2 dimensional array
+* array shape: numpyArray(rows=axis 0, columns= axis 1, levels= axis 2)  axis 2 denotes 3D array dimension
+
+```
+x1 = np.random.randint(5, size=6) # One-dimensional array
+x2 = np.random.randint(5, size(3, 4)) # Two-dimensional array, 3 rows and 4 columns)
+x3 = np.random.randint(5, size(3, 4, 5)) # Three-dimensional array
+
+numpyArray.shape - the size of each dimension
+numpyArray.ndim - the number of dimensions
+numpyArray.size - the total size of the array
+```
 
 **1. change array data type**
 ```
@@ -51,4 +64,14 @@ np.ma.masked_values(numpyArray, value, copy= True)
 value = masking value (float)
 numpyArray = array to mask
 copy = boolean, True- create a copy in the result, False- modifies the array and returns the view 
+```
+
+**9.remove the last element from an array**
+```
+array = numpyArray.pop()
+```
+
+**10.remove values based on index**
+```
+np.delete(numpyArray, index0
 ```
