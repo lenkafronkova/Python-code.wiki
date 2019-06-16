@@ -1,7 +1,14 @@
 # Basic functions:
-***type()**- returns the data type
+**type()**- returns the data type
 
 ![image](https://user-images.githubusercontent.com/23084713/59437267-8769bf80-8df1-11e9-89b2-3c3dada2e0de.png)
+
+**glob()**- lists data pointed to a path
+```
+data = glob.glob("path\*.dbf")
+```
+
+
 # Iterations:
 
 **split()**- splits a character on a symbol
