@@ -12,6 +12,7 @@ x3 = np.random.randint(5, size(3, 4, 5)) # Three-dimensional array
 numpyArray.shape - the size of each dimension
 numpyArray.ndim - the number of dimensions
 numpyArray.size - the total size of the array
+numpyArray.dtype - returns the type of the array (e.g int64)
 ```
 
 **1. change array data type**
