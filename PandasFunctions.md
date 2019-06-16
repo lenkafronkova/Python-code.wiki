@@ -10,7 +10,7 @@ df["column"].min()
 df["column"].mean()
 ```
 
-**3. list unique names in a dataframe**
+**3. list unique column names**
 ```
 df.name.unique()
 ```
@@ -30,4 +30,23 @@ pd.concat(dataframeList)
 df.to_csv("path"+"FileName.csv", sep=",")
 ```
 
+**7. change a specific column name**
+```
+df.rename(columns={"oldName":"newName"})
+```
+
+**8. list unique values from a column*
+```
+df["column"].unique()
+```
+
+**9. merge 2 dataframes based on a column**
+```
+df = pd.merge(df1, df2, on = "column")
+```
+
+**10. copy index to a new column**
+```
+df["new_column"] = df.index
+```
 
