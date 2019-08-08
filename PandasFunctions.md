@@ -52,6 +52,11 @@ df["new_column"] = df.index
 
 **11. pivot dataframe**
 ```
-df = df1.ivot(index = "columnName", columns = "columnName", values = "value")
+df = df1.pivot(index = "columnName", columns = "columnName", values = "value")
+```
+
+**12. create a new dataframe with specific column names**
+```
+df = pandas.DataFrame(columns = ['a','b','c'])
 ```
 
