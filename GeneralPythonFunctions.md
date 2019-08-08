@@ -35,6 +35,20 @@ characterData.split(".")
 del list[-0:9]
 ```
 
+** read every line of a csv s a list**
+```
+with open('csvFile', 'v') as p:
+         d = list(csv.reader(p))
+```
+
+**get an item from a list of lists (list 1, item1)**
+```
+list[1][1]
+```
+**insert a list of values to a specific row index**
+```
+dataFrame.loc[i] = list
+
 
 
 
