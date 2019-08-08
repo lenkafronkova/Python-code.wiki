@@ -28,7 +28,7 @@ characterData.split(".")
 
 ![image](https://user-images.githubusercontent.com/23084713/59429725-a7dd4e00-8de0-11e9-9bd5-c7106da74061.png)
 
-#Lists
+# Lists
 
 **keep elements of a list between index 0-9, the rest of them are deleted**
 ```
