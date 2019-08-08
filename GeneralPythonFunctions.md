@@ -8,6 +8,12 @@
 data = glob.glob("path\*.dbf")
 ```
 
+**os functions**
+```
+import os
+os.chdir=('folder')
+```
+
 
 # Iterations:
 
