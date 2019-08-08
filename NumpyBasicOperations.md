@@ -36,7 +36,7 @@ meanValue = numpyArray[~np.isnan(numpyArray)].mean()
 np.unique(numpyArray, return_counts= True)
 ```
 
-**5. loop through an array and applygin a condition**
+**5. loop through an array and apply a condition**
 ```
 for i in np.nditer(numpyArray, op_flags=['readwrite']):
 if i ==2:
@@ -74,5 +74,11 @@ array = numpyArray.pop()
 
 **10. remove values based on index**
 ```
-np. delete(numpyArray, index0
+np. delete(numpyArray, index0)
+```
+
+**11. return dimensions of an array**
+```
+numpyArray.shape()
+#returns (rows, columns)
 ```
