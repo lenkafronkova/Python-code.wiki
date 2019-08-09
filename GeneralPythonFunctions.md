@@ -7,32 +7,35 @@
 ```
 data = glob.glob("path\*.dbf")
 ```
-
+**split()**- splits a character on a symbol
+```
+characterVariable.split(".")
+```
 **os functions**
 ```
+#change directory
 import os
 os.chdir=('folder')
 ```
 ```
+#create a new directory
 directory = 'path'
 if not os.path.exists(directory):
        os.makedirs(directory)
-
+```
 **change string to lower case**
 ```
 x = 'z'
 x.lower()
 ```
-
+**split a character on a symbol**
+```
+characterVariable.split(".")
+```
 
 
 
 # Iterations:
-
-**split()**- splits a character on a symbol
-```
-characterData.split(".")
-```
 
 **zip()**- iteration over two or more lists in parallel:
 
@@ -46,6 +49,12 @@ characterData.split(".")
 
 ![image](https://user-images.githubusercontent.com/23084713/59429725-a7dd4e00-8de0-11e9-9bd5-c7106da74061.png)
 
+**loop through a list starting with a specific value(in this case 1)**
+```
+names = ["0", "1", "2"]
+for z in range(1, len(names)):
+         print(z)
+```
 # Lists
 
 **keep elements of a list between index 0-9, the rest of them are deleted**
