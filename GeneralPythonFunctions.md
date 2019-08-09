@@ -14,6 +14,16 @@ import os
 os.chdir=('folder')
 ```
 
+**change string to lower case**
+```
+x = 'z'
+x.lower()
+```
+
+import os
+os.chdir=('folder')
+```
+
 
 # Iterations:
 
