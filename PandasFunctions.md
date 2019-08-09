@@ -57,7 +57,7 @@ df = df1.pivot(index = "columnName", columns = "columnName", values = "value")
 
 **12. create a new dataframe with specific column names**
 ```
-df = pandas.DataFrame(columns = ['a','b','c'])
+df = pandas.DataFrame(columns = [listNameCharacters], index=[indexList])
 ```
 
 **13. subset pandas dataframe**
@@ -88,4 +88,7 @@ subset = df.loc[df["column"].isin(l)]
 #iloc - gets rows (or columns) at particular positions in the index (so it only takes integers)
 #iloc[row selection, column selection] OR iloc[:, 2] (all rows, first 3 columns)
 ```
+**17. read csv as a pandas dataframe and skip rows
+```
+pandas.read_csv("path.csv", skiprows=1)
 
