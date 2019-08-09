@@ -60,3 +60,32 @@ df = df1.pivot(index = "columnName", columns = "columnName", values = "value")
 df = pandas.DataFrame(columns = ['a','b','c'])
 ```
 
+**13. subset pandas dataframe**
+```
+df = df[df['columnName'] == 'x']
+```
+
+**14. create a new value based on a different value from a column**
+```
+dictionary = {1:100, 2:200}
+df['newColumn'].map(dictionary)
+```
+
+**15. subset pandas dataframe based on specific row characters**
+```
+l = ['x', 'b']
+subset = df.loc[df["column"].isin(l)]
+
+#df.loc - based on characters
+```
+
+**16. subsetting pandas dataframes with loc and iloc**
+```
+l = ['x', 'b']
+subset = df.loc[df["column"].isin(l)]
+
+#loc - gets rows (or columns) with particular labels from the index
+#iloc - gets rows (or columns) at particular positions in the index (so it only takes integers)
+#iloc[row selection, column selection] OR iloc[:, 2] (all rows, first 3 columns)
+```
+
