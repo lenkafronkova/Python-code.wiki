@@ -13,6 +13,10 @@ data = glob.glob("path\*.dbf")
 import os
 os.chdir=('folder')
 ```
+```
+directory = 'path'
+if not os.path.exists(directory):
+       os.makedirs(directory)
 
 **change string to lower case**
 ```
@@ -20,9 +24,7 @@ x = 'z'
 x.lower()
 ```
 
-import os
-os.chdir=('folder')
-```
+
 
 
 # Iterations:
