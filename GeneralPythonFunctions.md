@@ -23,6 +23,10 @@ directory = 'path'
 if not os.path.exists(directory):
        os.makedirs(directory)
 ```
+```
+#extract filename from os pathname
+str.split(os.path.basename('path'),'.')[0]
+```
 **change string to lower case**
 ```
 x = 'z'
