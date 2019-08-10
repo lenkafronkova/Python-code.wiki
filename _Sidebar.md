@@ -9,3 +9,4 @@
 
 * [Pandas](PandasFunctions)
 * [Plotting with Matplotlib](Matplotlib)
+* [Dictionaries](PythonDictionaries)
