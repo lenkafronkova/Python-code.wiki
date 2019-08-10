@@ -82,3 +82,15 @@ np. delete(numpyArray, index0)
 numpyArray.shape()
 #returns (rows, columns)
 ```
+**12. convert 2D array to 1D array**
+```
+numpyArray.ravel()
+```
+**13. reshape an array**
+```
+numpy.reshape(oldNumpyArray, (rows cols))
+```
+**14. element wise operations on an array**
+```
+array = numpyArray\2
+```
