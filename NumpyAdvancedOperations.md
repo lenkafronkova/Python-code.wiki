@@ -15,3 +15,9 @@ np.percentile(a= stackedArray, q=97.5, axis=2)
 ```
 np.nanpercentile(a= stackedArray, q=97.5, axis=2)
 ```
+**5. numpy array mask**
+```
+ar = numpyArray.ma.masked_where(array == 0)
+ar.mask
+ar.data
+```
