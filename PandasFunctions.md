@@ -22,7 +22,7 @@ df[df.variable == 0]
 
 **5. concatenate dataframes in a list**
 ```
-pd.concat(dataframeList)
+pandas.concat(dataframeList)
 ```
 
 **6. save pandas df to a csv**
@@ -116,4 +116,8 @@ df['difference']=df.diff(axis=1)
 ```
 df[difference'] = df['columnName'].diff()
 df['difference'] = df['A']-df['A'].shift(-1)
+```
+**23. subset pandas dataframe based on list values**
+```
+df[df['columnName'].isin([3,6])
 ```
