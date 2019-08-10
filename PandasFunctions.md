@@ -112,7 +112,7 @@ x = df.['column'].tolist()
 ```
 df['difference']=df.diff(axis=1)
 ```
-**22.difference between row 1 and the next row
+**22.difference between row 1 and the next row**
 ```
 df[difference'] = df['columnName'].diff()
 df['difference'] = df['A']-df['A'].shift(-1)
